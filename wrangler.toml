@@ -6,3 +6,14 @@ compatibility_date = "2026-06-01"
 binding = "DB"
 database_name = "aloui-office-db"
 database_id = "10bdeaa6-d954-493a-9d96-059d0209a6d3"
+```
+
+[ai]
+binding = "AI"
+```
+```
+[[d1_databases]]
+binding = "FILES1"
+database_name = "aloui-files-1"
+database_id = "شناسه پایگاه جدید"
+```
